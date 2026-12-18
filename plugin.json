@@ -1,0 +1,17 @@
+{
+  "name": "mob-react-native-expo-architecture",
+  "displayName": "React Native and Expo Router Modular App Architecture (Kiến trúc Ứng dụng Modular với React Native và Expo Router)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-react-native-expo-architecture",
+  "homepage": "https://github.com/vbc-official",
+  "description": "React Native and Expo Router Modular App Architecture | Kiến trúc Ứng dụng Modular với React Native và Expo Router - Thiết kế ứng dụng React Native và Expo Router theo mô hình module",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-react-native-expo-architecture (Kiến trúc Ứng dụng Modular với React Native và Expo Router) to my current task",
+    "Validate inputs and checklist for mob-react-native-expo-architecture"
+  ]
+}
